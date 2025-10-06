@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login and sign up form</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <span class="menu-btn material-symbols-rounded">menu</span>
+            <a href="" class="logo">
+            <img src="img/logo.jpg" alt="logo">
+            <h2>DEJI CODES</h2>
+            </a>
+            <ul class="links">
+                <span class="close-btn material-symbols-rounded">x</span>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Portfolio</a></li>
+                <li><a href="#">Courses</a></li>
+                <li><a href="#">About us</a></li>
+                <li><a href="#">Contact us</a></li>
+            </ul>
+            <button class="login-btn">LOG IN</button>
+        </nav>
+    </header>
+    <!-- Popup Form -->
+     <div class="blur-bg-overlay"></div>
+     <div class="form-popup">
+        <span class="close-btn material-symbols-rounded">x</span>
+        <div class="form-box" login>
+
+        </div>
+        <div class="form-box" signup>
+            <div class="form-details">
+                <h2>Welcome Back</h2>
+                <p>Please login using your personal information to stay connected with us </p>
+            </div>
+            <div class="form-content">
+                <h2>LOGIN</h2>
+                <form action="#">
+                    <div class="input-field">
+                        <input type="text" required>
+                        <label>Email</label>
+                    </div>
+                    <div class="input-field">
+                        <input type="password" required>
+                        <label>Password</label>
+                    </div>
+                    <a href="#" class="forgot-pass">Forgot password?</a>
+                    <button type="submit">Log In</button>
+                </form>
+                <div class="bottom-link">Don't have an account? <a href="#">Sign Up</a></div>
+            </div>
+        </div> 
+     </div>
+</body>
+</html>
